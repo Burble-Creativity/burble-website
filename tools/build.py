@@ -20,6 +20,10 @@ SITE = 'https://www.burbleneuro.com'
 BOOKING = 'https://links.burbleneuro.com/widget/bookings/burblenuero-amelia-soriano'
 esc = html.escape
 
+def tm(s):
+    """Escape text and set every ™ in superscript."""
+    return esc(s).replace('™', '<sup>™</sup>')
+
 TEAM = [
     dict(name='Amelia Soriano', role='Co-Founder & CEO', photo='team-amelia.jpg',
          points=['Personally connected to autism', 'Product and technology leadership', 'Scaling MDI™ across home, school, and therapy']),
@@ -259,8 +263,8 @@ def build_team(articles):
         <div class="ph"><img src="../assets/{p['photo']}" alt="{esc(p['name'])}" loading="lazy"></div>
         <div class="pb">
           <h3>{esc(p['name'])}</h3>
-          <p class="role">{esc(p['role'])}</p>
-          <ul>{''.join(f'<li>{esc(x)}</li>' for x in p['points'])}</ul>
+          <p class="role">{tm(p['role'])}</p>
+          <ul>{''.join(f'<li>{tm(x)}</li>' for x in p['points'])}</ul>
         </div>
       </article>''' for p in TEAM)
     home = read(os.path.join(ROOT, 'index.html'))
