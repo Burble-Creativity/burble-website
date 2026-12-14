@@ -487,3 +487,6 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;position:relative;z-
 .share a{color:var(--teal-ink)}
 .more-sec{padding-top:80px}
 .legal-sec{padding-top:24px}
+
+/* Trademark marks: small superscript that doesn't push the line apart */
+sup { font-size: .55em; line-height: 0; vertical-align: super; }
