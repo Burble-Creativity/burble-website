@@ -381,8 +381,8 @@ h3{font-size:19px;letter-spacing:-.01em;line-height:1.3;font-weight:600}
 .final .horizon .flare{top:124px}
 .final .wrap{position:relative;z-index:3}
 .final .lead{margin:0 auto}
-.final .stores{margin-top:34px}
-.contact-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.final .stores{margin-top:48px;gap:20px}
+.contact-row{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:24px}
 
 /* ---------- FOOTER ---------- */
 footer{border-top:1px solid var(--line);padding:64px 0 40px;position:relative;z-index:3;background:var(--bg)}
