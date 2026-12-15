@@ -490,3 +490,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;position:relative;z-
 
 /* Trademark marks: small superscript that doesn't push the line apart */
 sup { font-size: .55em; line-height: 0; vertical-align: super; }
+
+/* Autism Directory verified badge under the footer summary */
+.foot-badge{display:inline-block;margin-top:20px}
+.foot-badge img{display:block;width:150px;height:150px}
