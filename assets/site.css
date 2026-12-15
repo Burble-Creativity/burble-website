@@ -391,7 +391,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 40px;position:relative;z-
 .foot p{color:var(--muted);font-size:15px;max-width:300px}
 .foot h4{font-size:13px;font-weight:600;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin-bottom:16px}
 .foot ul{list-style:none}
-.foot li{margin-bottom:10px}
+.foot li{margin-bottom:20px}
 .foot li a{color:var(--muted);font-size:15px;transition:color .2s}
 .foot li a:hover{color:var(--text)}
 .copy{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--dim);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
