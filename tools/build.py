@@ -172,7 +172,7 @@ def nav(d, active=''):
     def a(href, label, key=''):
         cur = ' aria-current="page"' if key and key == active else ''
         return f'<a href="{href}"{cur}>{label}</a>'
-    links = [a(f'{r}#families-and-institutions', 'For Organizations'), a(f'{r}transition-corners/', 'Transition Corners', 'corners'), a(f'{r}#science', 'The Science'), a(f'{r}#demo', 'Demo'),
+    links = [a(f'{r}#families-and-institutions', 'For Organizations'), a(f'{r}#science', 'The Science'), a(f'{r}#demo', 'Demo'),
              a(f'{r}who-we-are/', 'Who We Are', 'team'), a(f'{r}#how-it-works', 'How to Get Started'), a(f'{r}blog/', 'Blog', 'blog'), a(f'{r}#contact', 'Contact')]
     return f'''{icons()}
 
@@ -258,7 +258,6 @@ def footer(d):
         <ul>
           <li><a href="{r}who-we-are/">Who We Are</a></li>
           <li><a href="{r}#families-and-institutions">For Organizations</a></li>
-          <li><a href="{r}transition-corners/">Transition Corners</a></li>
           <li><a href="{r}blog/">Blog</a></li>
           <li><a href="{r}privacypolicy/">Privacy Policy</a></li>
         </ul>
@@ -390,6 +389,7 @@ def build_stories():
     write('stories/index.html', html_)
 
 def build_corners():
+    # Unlisted for now: the page is live but nothing on the site links to it.
     d = 1
     demo = next(s for s in STORIES if s['id'] == 'one-step-in')
     def cards(items):
@@ -481,7 +481,7 @@ def build_corners():
 </section>
 '''
     html_ = (head(d, 'Transition Corners | Burble Neuro', 'Give kids a few calm minutes before they walk in. Burble Neuro transition corners for classrooms, clinics, gyms, studios, libraries and more. Try one free for 30 days.', 'transition-corners')
-             + nav(d, 'corners') + body + final_cta(d) + footer(d) + '</body>\n</html>\n')
+             + nav(d) + body + final_cta(d) + footer(d) + '</body>\n</html>\n')
     write('transition-corners/index.html', html_)
 
 def build_blog(articles):
