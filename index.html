@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Burble | The Sensory Regulation App for Autistic Learners — Home, School &amp; Therapy</title>
-<meta name="description" content="Burble turns everyday phones, tablets, and TVs into calm, sensory-safe environments. No hardware. No setup. No new routines to learn. Now on the App Store and Google Play.">
+<title>Burble Neuro | The Sensory Regulation App for Autistic Learners — Home, School &amp; Therapy</title>
+<meta name="description" content="Burble Neuro turns everyday phones, tablets, and TVs into calm, sensory-safe environments. No hardware. No setup. No new routines to learn. Available on the App Store and Google Play.">
 <meta name="theme-color" content="#05060a">
 <link rel="icon" href="assets/mark.svg">
 <script>
@@ -38,33 +38,35 @@
       <img class="logo-light" src="assets/wordmark-dark.svg" alt="burble neuro">
     </a>
     <nav class="links" aria-label="Primary">
-      <a href="#story">Our Story</a>
-      <a href="#how-it-works">How It Works</a>
+      <a href="#families-and-institutions">For Organizations</a>
+      <a href="transition-corners/">Transition Corners</a>
       <a href="#science">The Science</a>
-      <a href="#families-and-institutions">Families, Schools &amp; Clinics</a>
       <a href="#demo">Demo</a>
       <a href="who-we-are/">Who We Are</a>
+      <a href="#how-it-works">How to Get Started</a>
       <a href="blog/">Blog</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a class="ghost-link" href="#contact">Contact</a>
-      <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch theme">
-        <svg class="moon"><use href="#i-moon"/></svg><svg class="sun"><use href="#i-sun"/></svg>
-      </button>
       <a class="btn btn-primary btn-sm" href="#download">Get the app</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
       </button>
     </div>
   </div>
+  <div class="theme-slot">
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch to light mode" title="Switch theme">
+      <svg class="moon"><use href="#i-moon"/></svg><svg class="sun"><use href="#i-sun"/></svg>
+    </button>
+  </div>
 </header>
 <div class="drawer" id="drawer">
-  <a href="#story">Our Story</a>
-  <a href="#how-it-works">How It Works</a>
+  <a href="#families-and-institutions">For Organizations</a>
+  <a href="transition-corners/">Transition Corners</a>
   <a href="#science">The Science</a>
-  <a href="#families-and-institutions">Families, Schools &amp; Clinics</a>
   <a href="#demo">Demo</a>
   <a href="who-we-are/">Who We Are</a>
+  <a href="#how-it-works">How to Get Started</a>
   <a href="blog/">Blog</a>
   <a href="#contact">Contact</a>
   <div class="stores stack">
@@ -81,9 +83,13 @@
   <div class="rails"></div>
   <canvas class="particles" id="particles"></canvas>
   <div class="wrap center">
-    <span class="pill reveal"><span class="dot"></span>Now live on the App Store &amp; Google Play</span>
-    <h1 class="reveal"><span class="grad">Turn the screens you already own into the</span> <span class="serif accent">calm</span> <span class="grad">your child actually needs.</span></h1>
-    <p class="lead reveal">Burble turns everyday phones, tablets, and TVs into calm, sensory-safe environments. No hardware. No setup. No new routines to learn. Just press play and let the environment do the work.</p>
+    <span class="pill reveal"><span class="dot"></span>Available on the App Store and Google Play.</span>
+    <h1 class="reveal"><span class="grad">Regulation first.</span> <br><span class="serif accent">Everything else follows.</span></h1>
+    <div class="hero-intro reveal">
+      <p class="lead">Our patented storytelling methodology turns everyday phones, tablets, and TVs into calm, sensory-safe environments for neurodivergent minds.</p>
+      <p class="lead">No hardware. No setup. And no new routines to learn. Just press play.</p>
+      <p class="lead">It’s an ideal regulation tool for people on the autism spectrum, and for ADHD, AuDHD, audio processing disorder (APD) and other non-linear thinkers in the neurodiversity community.</p>
+    </div>
     <div class="stores reveal">
       <a class="store primary" data-store="ios" href="#download"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
       <a class="store ghost" data-store="android" href="#download"><svg><use href="#i-play"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
@@ -94,7 +100,7 @@
   <div class="window-wrap reveal">
     <div class="window">
       <div class="window-inner">
-        <div class="window-bar"><i></i><i></i><i></i><span>Burble · Now playing</span></div>
+        <div class="window-bar"><i></i><i></i><i></i><span>Burble Neuro · Now playing</span></div>
         <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true">
           <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
           <source src="assets/hero-desktop.mp4" type="video/mp4">
@@ -162,45 +168,52 @@
   </div>
 </section>
 
-<!-- OUR STORY -->
-<section class="section" id="story" style="padding-top:60px">
+<!-- FAMILIES / SCHOOLS / CLINICS -->
+<section class="section" id="families-and-institutions">
+  <span id="download" style="position:absolute;top:60px"></span>
+  <div class="rails"></div>
   <div class="wrap">
-    <div class="split">
-      <div class="reveal">
-        <span class="pill"><span class="dot"></span>Our Story</span>
-        <h2><span class="grad">Built from lived experience,</span> <span class="serif">not theory.</span></h2>
-        <div class="prose">
-          <p><strong>Your child doesn't need to be fixed.</strong> Their environment needs to work better for their nervous system. That's where Burble began.</p>
-        </div>
-        <div class="founders">
-          <div class="founder">
-            <div class="role">Co-founder</div>
-            <h3>Taylor Cole</h3>
-            <p>Built MDI<sup>™</sup> from inside that experience, living with Auditory Processing Disorder, and knowing firsthand what it feels like when the world around you works against your nervous system instead of with it.</p>
-          </div>
-          <div class="founder">
-            <div class="role">Co-founder &amp; CEO</div>
-            <h3>Amelia Soriano</h3>
-            <p>Built the platform to make that insight scalable, so the same regulation support that works in a therapy session can follow a child to the classroom, the car, and home without losing the routine they've already settled into.</p>
-          </div>
-        </div>
-      </div>
-      <div class="media-card reveal" style="aspect-ratio:4/5">
-        <img src="assets/img5.png" alt="Two children sitting on cushions in front of a calm, softly lit projected environment">
-        <div class="media-cap">The environment does the work.</div>
-      </div>
+    <div class="section-head center reveal">
+      <div class="eyebrow-row"><span class="pill"><span class="dot"></span>Families · Schools · Clinics</span></div>
+      <h2 class="grad">Easy portability across environments</h2>
+      <p class="lead">Download it today on the App Store and Google Play. One regulation routine that follows a child from home to the classroom to the therapy room.</p>
     </div>
-
     <div class="audience">
       <div class="card reveal">
         <span class="tag">For Families</span>
         <h3>Calm, wherever your child needs it.</h3>
-        <p>Use Burble anywhere your child needs calm: after school, during errands, before bed, in the car, or in a waiting room. The same regulation experiences can support home, therapy, and classroom routines.</p>
+        <p>Use Burble Neuro anywhere your child needs calm: after school, during errands, before bed, in the car, or in a waiting room. The same regulation experiences can support home, therapy, and classroom routines.</p>
       </div>
       <div class="card reveal">
         <span class="tag" style="color:var(--violet-ink)">For Schools &amp; Clinics</span>
         <h3>A simple regulation tool on devices you own.</h3>
-        <p>Give classrooms and clinics a simple regulation tool that runs on devices they already own. Use Burble for transitions, calming corners, special education support, and therapy sessions.</p>
+        <p>Give classrooms and clinics a simple regulation tool that runs on devices they already own. Use Burble Neuro for transitions, calming corners, special education support, and therapy sessions.</p>
+      </div>
+    </div>
+    <div class="tiers">
+      <div class="tier feature reveal">
+        <span class="who">Families</span>
+        <h3>Portable sensory de-escalation in your pocket</h3>
+        <p class="desc">Post-school decompression, restaurant transitions, or bedtime routines.</p>
+        <div class="model"><small>Pricing model</small><strong>Monthly mobile app subscription</strong></div>
+        <div class="stores">
+          <a class="store primary" data-store="ios" href="#download"><svg><use href="#i-apple"/></svg><span><b>App Store</b></span></a>
+          <a class="store ghost" data-store="android" href="#download"><svg><use href="#i-play"/></svg><span><b>Google Play</b></span></a>
+        </div>
+      </div>
+      <div class="tier reveal">
+        <span class="who">Schools</span>
+        <h3>District-wide Tier-1 regulation infrastructure</h3>
+        <p class="desc">Classroom-wide transitions, behavioral referral reduction, and transition corners.</p>
+        <div class="model"><small>Pricing model</small><strong>Annual site license (enterprise deployment)</strong></div>
+        <a class="btn btn-ghost" href="https://links.burbleneuro.com/widget/bookings/burblenuero-amelia-soriano">Schedule a call <span class="arrow">→</span></a>
+      </div>
+      <div class="tier reveal">
+        <span class="who">Clinics</span>
+        <h3>Session regulation support for your clients</h3>
+        <p class="desc">Session warm-ups and transitions, co-regulation practice, and structured carry-over between appointments.</p>
+        <div class="model"><small>Pricing model</small><strong>Schedule a call to discuss</strong></div>
+        <a class="btn btn-ghost" href="https://links.burbleneuro.com/widget/bookings/burblenuero-amelia-soriano">Schedule a call <span class="arrow">→</span></a>
       </div>
     </div>
   </div>
@@ -211,7 +224,7 @@
   <div class="beam-src"></div><div class="beam"></div>
   <div class="wrap">
     <div class="section-head center reveal">
-      <div class="eyebrow-row"><span class="pill"><span class="dot"></span>How It Works</span></div>
+      <div class="eyebrow-row"><span class="pill"><span class="dot"></span>How to Get Started</span></div>
       <h2 class="grad">Regulation in three steps.</h2>
       <p class="lead">That’s the whole setup. That’s the point.</p>
     </div>
@@ -220,7 +233,7 @@
         <div class="step reveal">
           <div class="n">01</div>
           <h3>Download the app</h3>
-          <p>Burble installs on any phone, tablet, or smart TV your family or classroom already uses. Stream or download experiences for offline regulation on the school bus, in the waiting room, or anywhere Wi‑Fi isn’t.</p>
+          <p>Burble Neuro installs on any phone, tablet, or smart TV your family or classroom already uses. Stream or download experiences for offline regulation on the school bus, in the waiting room, or anywhere Wi‑Fi isn’t.</p>
           <div class="stores left">
             <a class="store ghost" data-store="ios" href="#download"><svg><use href="#i-apple"/></svg><span><b>App Store</b></span></a>
             <a class="store ghost" data-store="android" href="#download"><svg><use href="#i-play"/></svg><span><b>Google Play</b></span></a>
@@ -232,7 +245,7 @@
           <p>For rising overwhelm, a withdrawn or shut-down state, or an everyday transition. Each one is designed to meet your child where they are right now, not where you need them to be.</p>
         </div>
       </div>
-      <div class="phone reveal"><img src="assets/phone.png" alt="Burble app screen: choose your story style"></div>
+      <div class="phone reveal"><img src="assets/phone.png" alt="Burble Neuro app screen: choose your story style"></div>
       <div class="steps">
         <div class="step reveal">
           <div class="n">03</div>
@@ -242,7 +255,7 @@
         <div class="step hl reveal">
           <div class="n">✦</div>
           <h3>Nothing required</h3>
-          <p>None of them require anything from your child.</p>
+          <p>No experience asks anything of your child.</p>
         </div>
       </div>
     </div>
@@ -256,7 +269,7 @@
       <div class="reveal">
         <span class="pill"><span class="dot" style="background:var(--gold);box-shadow:0 0 10px var(--gold)"></span>The scale of the mismatch</span>
         <h2><span class="grad">The systems children depend on aren't built for their</span> <span class="serif">nervous systems.</span></h2>
-        <div class="callout">Potential isn't the problem. The environment is. <span class="accent">We built Burble to fix the environment.</span></div>
+        <div class="callout">Potential isn't the problem. The environment is. <span class="accent">We built Burble Neuro to fix the environment.</span></div>
       </div>
       <div class="reveal">
         <div class="stats">
@@ -267,7 +280,7 @@
         <div class="prose">
           <p>The most common reason children are referred for school disciplinary action isn't academic failure. It's behavioral disruption — which is, almost always, a regulation failure happening upstream.</p>
           <p>No infrastructure has existed to address regulation across every environment a child lives in. <strong>Until now.</strong></p>
-          <p>Burble starts where the need is most acute: autistic learners, where the mismatch between nervous system and environment is most visible. Designed for the most complex regulation needs. Built to serve every neurotype.</p>
+          <p>Burble Neuro starts where the need is most acute: autistic learners, where the mismatch between nervous system and environment is most visible. Designed for the most complex regulation needs. Built to serve every neurotype.</p>
         </div>
         <p class="sources">Sources: CDC MMWR 2025, U.S. Dept. of Education, NIMH, Scientific Reports/Nature 2022.</p>
       </div>
@@ -296,7 +309,7 @@
       <div class="b b-2 reveal">
         <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div>
         <h3>The content platform</h3>
-        <p>Burble's authoring system coordinates narrative, visuals, and sound through embedded MDI<sup>™</sup> rules — allowing the story library to scale without compromising the methodology.</p>
+        <p>Burble Neuro's authoring system coordinates narrative, visuals, and sound through embedded MDI<sup>™</sup> rules — allowing the story library to scale without compromising the methodology.</p>
         <p>Every experience passes a human review gate before publication. Technology makes MDI<sup>™</sup> scalable. It does not replace the design intelligence behind it.</p>
       </div>
       <div class="b b-3 reveal">
@@ -320,51 +333,12 @@
         <div class="txt">
           <span class="tag">The Solution</span>
           <h3>Minimally Defined Immersion (MDI<sup>™</sup>)</h3>
-          <p>Burble works in reverse. By stripping away cognitive tracking, character dialogue, and complex focal shifts, we utilize slow visual pacing and low sensory contrast and ambient sound at frequencies that don't compete for attention.</p>
+          <p>Burble Neuro works in reverse. By stripping away cognitive tracking, character dialogue, and complex focal shifts, we utilize slow visual pacing and low sensory contrast and ambient sound at frequencies that don't compete for attention.</p>
           <p>The result is an environment the nervous system can enter without effort and rest inside.</p>
         </div>
       </div>
       <div class="b moat reveal">
         <p>The moat is the methodology: <span style="color:var(--muted)">sensory design rules, software delivery, and cross-environment continuity working as one protected system.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAMILIES / SCHOOLS / CLINICS -->
-<section class="section" id="families-and-institutions">
-  <span id="download" style="position:absolute;top:60px"></span>
-  <div class="rails"></div>
-  <div class="wrap">
-    <div class="section-head center reveal">
-      <div class="eyebrow-row"><span class="pill"><span class="dot"></span>Families · Schools · Clinics</span></div>
-      <h2 class="grad">Burble is live.</h2>
-      <p class="lead">Download it today on the App Store and Google Play. One regulation routine that follows a child from home to the classroom to the therapy room.</p>
-    </div>
-    <div class="tiers">
-      <div class="tier feature reveal">
-        <span class="who">Families</span>
-        <h3>Portable sensory de-escalation in your pocket</h3>
-        <p class="desc">Post-school decompression, restaurant transitions, or bedtime routines.</p>
-        <div class="model"><small>Pricing model</small><strong>Monthly mobile app subscription</strong></div>
-        <div class="stores">
-          <a class="store primary" data-store="ios" href="#download"><svg><use href="#i-apple"/></svg><span><b>App Store</b></span></a>
-          <a class="store ghost" data-store="android" href="#download"><svg><use href="#i-play"/></svg><span><b>Google Play</b></span></a>
-        </div>
-      </div>
-      <div class="tier reveal">
-        <span class="who">Schools</span>
-        <h3>District-wide Tier-1 regulation infrastructure</h3>
-        <p class="desc">Classroom-wide transitions, behavioral referral reduction, and calming sensory corners.</p>
-        <div class="model"><small>Pricing model</small><strong>Annual site license (enterprise deployment)</strong></div>
-        <a class="btn btn-ghost" href="https://links.burbleneuro.com/widget/bookings/burblenuero-amelia-soriano">Schedule a call <span class="arrow">→</span></a>
-      </div>
-      <div class="tier reveal">
-        <span class="who">Clinics</span>
-        <h3>Session regulation support for your clients</h3>
-        <p class="desc">Session warm-ups and transitions, co-regulation practice, and structured carry-over between appointments.</p>
-        <div class="model"><small>Pricing model</small><strong>Schedule a call to discuss</strong></div>
-        <a class="btn btn-ghost" href="https://links.burbleneuro.com/widget/bookings/burblenuero-amelia-soriano">Schedule a call <span class="arrow">→</span></a>
       </div>
     </div>
   </div>
@@ -381,11 +355,12 @@
     <div style="position:relative">
       <div class="demo-glow"></div>
       <div class="demo-frame reveal">
-        <div class="player" id="player" style="background-image:url('https://i.ytimg.com/vi/4Jb5eOz8gb4/sddefault.jpg')" role="button" tabindex="0" aria-label="Play the Burble demo video">
+        <div class="player" id="player" style="background-image:url('https://i.ytimg.com/vi/4Jb5eOz8gb4/sddefault.jpg')" role="button" tabindex="0" aria-label="Play the Burble Neuro demo video">
           <div class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M7 4.5v15l13-7.5z"/></svg></div>
         </div>
       </div>
     </div>
+    <p class="more-link reveal"><a class="btn btn-ghost" href="stories/">Experience more stories <span class="arrow">→</span></a></p>
   </div>
 </section>
 
@@ -444,10 +419,6 @@
         <figcaption class="who-row"><div><b>5th grade student</b></div></figcaption>
       </figure>
       <figure class="quote reveal">
-        <p>“Played with it today… wow”</p>
-        <figcaption class="who-row"><div><b>Dr. Doug Brackmann</b></div></figcaption>
-      </figure>
-      <figure class="quote reveal">
         <p>“I really liked the story. I am really happy!”</p>
         <figcaption class="who-row"><div><b>5th grade student</b></div></figcaption>
       </figure>
@@ -486,11 +457,15 @@
       <div>
         <div class="eyebrow-row"><span class="pill"><span class="dot"></span>From the blog</span></div>
         <h2 class="grad" style="margin-bottom:14px">The thinking behind the category.</h2>
-        <p class="lead">Burble is building a category that didn’t exist before: regulation infrastructure. Explore the research, clinical foundations, and lived experience behind regulation-first design.</p>
+        <p class="lead">Burble Neuro is building a category that didn’t exist before: regulation infrastructure. Explore the research, clinical foundations, and lived experience behind regulation-first design.</p>
       </div>
       <a class="btn btn-ghost" href="blog/">Read more on our blog <span class="arrow">→</span></a>
     </div>
     <div class="posts">
+      <a class="post reveal" href="articles/why-arrivals-are-hard-for-neurodivergent-kids/">
+        <div class="th"><img src="assets/img5.png" alt="" loading="lazy"></div>
+        <div class="body"><h3>Why arrivals are hard for neurodivergent kids, and what a transition corner does about it</h3><span class="link-arrow">Read article <span class="arrow">→</span></span></div>
+      </a>
       <a class="post reveal" href="articles/the-communication-gap-new-research-on-autistic%E2%80%93neurotypical-mismatch/">
         <div class="th"><img src="assets/blog1.jpg" alt="" loading="lazy"></div>
         <div class="body"><h3>The Communication Gap: New Research on Autistic–Neurotypical Mismatch</h3><span class="link-arrow">Read article <span class="arrow">→</span></span></div>
@@ -498,10 +473,6 @@
       <a class="post reveal" href="articles/storythinking-how-narrative-builds-creativity-resilience-and-regulated-minds/">
         <div class="th"><img src="assets/blog2.jpg" alt="" loading="lazy"></div>
         <div class="body"><h3>Storythinking: How Narrative Builds Creativity, Resilience, and Regulated Minds</h3><span class="link-arrow">Read article <span class="arrow">→</span></span></div>
-      </a>
-      <a class="post reveal" href="articles/how-nonverbal-autistic-children-gain-speech-why-regulation-comes-first/">
-        <div class="th"><img src="assets/blog3.jpg" alt="" loading="lazy"></div>
-        <div class="body"><h3>How Nonverbal Autistic Children Gain Speech: Why Regulation Comes First</h3><span class="link-arrow">Read article <span class="arrow">→</span></span></div>
       </a>
     </div>
   </div>
@@ -542,8 +513,9 @@
       <div>
         <h4>Product</h4>
         <ul>
-          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#how-it-works">How to Get Started</a></li>
           <li><a href="#science">The Science</a></li>
+          <li><a href="stories/">Stories</a></li>
           <li><a data-store="ios" href="#download">App Store</a></li>
           <li><a data-store="android" href="#download">Google Play</a></li>
         </ul>
@@ -552,7 +524,8 @@
         <h4>Company</h4>
         <ul>
           <li><a href="who-we-are/">Who We Are</a></li>
-          <li><a href="#families-and-institutions">For Schools &amp; Clinics</a></li>
+          <li><a href="#families-and-institutions">For Organizations</a></li>
+          <li><a href="transition-corners/">Transition Corners</a></li>
           <li><a href="blog/">Blog</a></li>
           <li><a href="privacypolicy/">Privacy Policy</a></li>
         </ul>
@@ -587,7 +560,7 @@
 
 /* demo: load YouTube on click */
 const player=document.getElementById('player');
-const play=()=>{player.innerHTML='<iframe src="https://www.youtube.com/embed/4Jb5eOz8gb4?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Burble demo"></iframe>';player.style.cursor='default'};
+const play=()=>{player.innerHTML='<iframe src="https://www.youtube.com/embed/4Jb5eOz8gb4?autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Burble Neuro demo"></iframe>';player.style.cursor='default'};
 player.addEventListener('click',play,{once:true});
 player.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}},{once:true});
 

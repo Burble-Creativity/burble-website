@@ -42,3 +42,15 @@ drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{drawer.c
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.hero')?i*80:0)+'ms';io.observe(el)});
 
+/* story players: load YouTube only when someone presses play */
+document.querySelectorAll('[data-video]').forEach(p=>{
+  const play=()=>{
+    if(p.querySelector('iframe'))return;
+    const f=document.createElement('iframe');
+    f.src='https://www.youtube.com/embed/'+p.dataset.video+'?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=p.dataset.title;
+    p.replaceChildren(f);p.removeAttribute('role');p.removeAttribute('tabindex');p.style.cursor='default';
+  };
+  p.addEventListener('click',play);
+  p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}});
+});
