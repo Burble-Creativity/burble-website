@@ -2,3 +2,5 @@
 .claude/
 __pycache__/
 *.src
+# unpublished drafts: everything in this repo is served publicly
+drafts/
